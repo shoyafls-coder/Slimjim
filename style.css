@@ -1,0 +1,94 @@
+
+.menu {
+  list-style: none;
+  display: flex;
+  background: rgb(107, 107, 107);
+  padding: 0;
+}
+
+.menu li {
+  position: relative;
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+.menu a:hover {
+  background-color: #ffd7f3;
+  color: rgb(39, 39, 39);
+}
+
+.menu a.active {
+  background-color: #f56c7c;
+  color: white;
+} 
+
+.menu a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.subcontent a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* hidden submenu */
+.subcontent {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #e9546a;
+  list-style: none;
+  padding: 0;
+  width: 150px;
+}
+
+.subcontent li {
+  padding: 10px;
+}
+
+.subcontent li:hover {
+  background: #ffcce0;
+}
+
+/* show when hovered */
+.dropdown:hover .subcontent {
+  display: block;
+}
+
+.dropdown a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+
+.text-cont {
+    background-image: url(hall3.jpg); /* Replace with your image path */
+    background-size: cover; /* Resizes the background image to cover the entire container */
+    background-position: right; /* Centers the background image */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+    height: 300px; 
+    color: rgb(249, 245, 248); /* Set text color for readability */
+    text-align: center; 
+    padding-top: 100px; /* Add padding to vertically position text, or use positioning */
+}
+
+.textsquad {
+    background-color: rgba(233, 84, 106, 0.61);
+    background-position: center;
+    display: inline-block;
+    padding: 10px;
+}
